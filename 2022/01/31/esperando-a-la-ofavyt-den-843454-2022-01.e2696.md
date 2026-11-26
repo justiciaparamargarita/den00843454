@@ -8,6 +8,7 @@ para: "fiscaliapcyf40@fiscalias.gob.ar, ofavyt@fiscalias.gob.ar"
 cc: "kuchasky@gmail.com"
 asunto: "Re: Esperando a la OFAVyT - DEN 843454 - 2022-01-27"
 hilo: "e2687"
+responde_a: "e2850"
 origen_email: "fuentes/emails/justiciaparamargarita.ar/2022-01/esperando-a-la-ofavyt-den-843454-2022-01.e2696.eml"
 sha256: "ab7b132d85715d203d8e5c4727d1b68cf8694a938918238c9ff5f152d165cd3c"
 ---
@@ -24,19 +25,3 @@ Me da curiosidad como es que aparecio de la nada... estoy mas perturbado que el 
 
 Nicolas H. Kosciuk
 DNI 28731776
-
-El 27/1/22 a las 13:17, Fiscalia PCyF 40 escribió:
-> Buenos días: en respuesta a su correo, indico que el correo de la 
-> Oficina de Víctimas y Testigos resulta ser ofavyt@fiscalias.gob.ar. 
-> Asimismo, pongo en copia a dicha dependencia a fin de que evacúe la 
-> consulta realizada. Por favor, confirmar recepción. Muchas gracias, 
-> saludos cordiales.-
-> 
-> 
-> *Ingrid Bearzot*
-> 
-> *Fiscalía PCyF N° 40 – Unidad Fiscal Sur*
-> 
-> *Ministerio Público Fiscal C.A.B.A*
-> 
-> ***Avenida Paseo Colón 1333 Piso 3 F - CABA*
