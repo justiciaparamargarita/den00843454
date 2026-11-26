@@ -38,3 +38,20 @@ El 1/2/22 a las 08:14, Maria Jose Cavallari escribió:
 > *Ministerio Público Fiscal C.A.B.A*
 > 
 > *Av. Paseo Colón 1333 - Piso 3º  Frente*
+> 
+> ------------------------------------------------------------------------
+> El 27/1/22 a las 13:17, Fiscalia PCyF 40 escribió:
+>> Buenos días: en respuesta a su correo, indico que el correo de la 
+>> Oficina de Víctimas y Testigos resulta ser ofavyt@fiscalias.gob.ar. 
+>> Asimismo, pongo en copia a dicha dependencia a fin de que evacúe la 
+>> consulta realizada. Por favor, confirmar recepción. Muchas gracias, 
+>> saludos cordiales.-
+>> 
+>> 
+>> *Ingrid Bearzot*
+>> 
+>> *Fiscalía PCyF N° 40 – Unidad Fiscal Sur*
+>> 
+>> *Ministerio Público Fiscal C.A.B.A*
+>> 
+>> ***Avenida Paseo Colón 1333 Piso 3 F - CABA*
